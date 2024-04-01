@@ -1,1 +1,1 @@
-TODO
+このツールを作成した背景と詳細については[説明](https://github.com/kenty02/regoviz/wiki/%E8%AA%AC%E6%98%8E)をご覧ください。
